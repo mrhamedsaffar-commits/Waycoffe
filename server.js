@@ -55,8 +55,10 @@ app.use((req, res, next) => {
   }
   next();
 });
-app.use(express.static(path.join(__dirname, 'public'), { extensions: ['html'], maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0 }));
-
+app.get('/style.css', (_req, res) => res.sendFile(path.join(__dirname, 'style.css')));
+app.get('/app.js', (_req, res) => res.sendFile(path.join(__dirname, 'app.js')));
+app.get('/manifest.webmanifest', (_req, res) => res.sendFile(path.join(__dirname, 'manifest.webmanifest')));
+app.use('/icons', express.static(path.join(__dirname, 'icons'), { maxAge: '1h' }));
 function dataKey(file) { return path.basename(file, path.extname(file)); }
 async function readJson(file, fallback) {
   if (pool) {
@@ -331,7 +333,4 @@ app.put('/api/admin/menu/:id', auth, requireRole('admin'), async (req, res, next
 });
 app.post('/api/admin/menu', auth, requireRole('admin'), async (req,res,next)=>{try{const b=req.body||{};if(!cleanText(b.name,80)||!['food','drinks'].includes(b.section))return fail(res,400,'نام و دسته‌بندی معتبر محصول لازم است.');if(b.price!==''&&b.price!=null&&!validPrice(b.price))return fail(res,400,'قیمت معتبر نیست.');if(b.costPrice!==''&&b.costPrice!=null&&!validCost(b.costPrice))return fail(res,400,'بهای تمام‌شده معتبر نیست.');const item={id:`custom-${crypto.randomBytes(6).toString('hex')}`,name:cleanText(b.name,80),description:cleanText(b.description,240),section:b.section,category:'other',price:b.price===''||b.price==null?null:Number(b.price),costPrice:b.costPrice===''||b.costPrice==null?0:Number(b.costPrice),stock:b.stock===''||b.stock==null?0:Number(b.stock),minStock:b.minStock===''||b.minStock==null?0:Number(b.minStock),available:true,ingredients:[],allergens:[],temperature:'any',sweetness:'any',caffeine:false,moods:[],image:''};await mutateJson(FILES.menu,[],all=>all.push(item));emit('menu-updated',{id:item.id});res.status(201).json({ok:true,item})}catch(err){next(err)}});
 app.delete('/api/admin/menu/:id', auth, requireRole('admin'), async (req,res,next)=>{try{let removed;await mutateJson(FILES.menu,[],all=>{const i=all.findIndex(p=>p.id===req.params.id);if(i>=0)removed=all.splice(i,1)[0];});if(!removed)return fail(res,404,'محصول پیدا نشد.');emit('menu-updated',{id:req.params.id,deleted:true});res.json({ok:true})}catch(err){next(err)}});
-
-app.get('*',(req,res)=>req.path.startsWith('/api/')?res.status(404).json({ok:false,error:'مسیر پیدا نشد.'}):res.sendFile(path.join(__dirname,'public','index.html')));
-app.use((err,_req,res,_next)=>{console.error(err);if(!res.headersSent)res.status(500).json({ok:false,error:'خطای داخلی سرور.'});});
-app.listen(PORT,()=>console.log(`WAY Café v6.1.0 listening on http://localhost:${PORT}`));
+app.get('*',(req,res)=>req.path.startsWith('/api/')?res.status(404).json({ok:false,error:'مسیر پیدا نشد.'}):res.sendFile(path.join(__dirname,'index.html')));app.listen(PORT,()=>console.log(`WAY Café v6.1.0 listening on http://localhost:${PORT}`));
