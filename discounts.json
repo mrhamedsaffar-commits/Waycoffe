@@ -1,0 +1,14 @@
+[
+  {
+    "id": "welcome10",
+    "code": "WELCOME10",
+    "type": "percent",
+    "value": 10,
+    "minOrder": 0,
+    "maxUses": 0,
+    "used": 0,
+    "active": true,
+    "expiresAt": null,
+    "createdAt": "2026-11-22T00:00:00.000Z"
+  }
+]
