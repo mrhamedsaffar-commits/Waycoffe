@@ -1,1 +1,784 @@
-
+[
+  {
+    "id": "espresso",
+    "name": "اسپرسو",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/espresso.webp",
+    "description": "قهوه‌ای کوتاه و غلیظ",
+    "emoji": "☕",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "energy",
+      "focus",
+      "aftermeal"
+    ],
+    "ingredients": [
+      "قهوه"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "americano",
+    "name": "آمریکانو",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/cold-brew.webp",
+    "description": "قهوه‌ای سبک‌تر و خوش‌عطر",
+    "emoji": "☕",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "energy",
+      "focus"
+    ],
+    "ingredients": [
+      "قهوه"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "latte",
+    "name": "لاته",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/latte.webp",
+    "description": "اسپرسو با شیر و بافت لطیف",
+    "emoji": "🥛",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "calm",
+      "focus"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شیر"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "cappuccino",
+    "name": "کاپوچینو",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/latte.webp",
+    "description": "اسپرسو، شیر و فوم لطیف",
+    "emoji": "☕",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "focus",
+      "calm",
+      "aftermeal"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شیر"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "mocha",
+    "name": "موکا",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/chocolate-shake.webp",
+    "description": "ترکیب قهوه و شکلات",
+    "emoji": "🍫",
+    "temperature": "hot",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "sweet",
+      "tired"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شکلات"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-americano",
+    "name": "آیس آمریکانو",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/iced-americano.webp",
+    "description": "آمریکانوی خنک با یخ",
+    "emoji": "🧊",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "energy",
+      "fresh"
+    ],
+    "ingredients": [
+      "قهوه",
+      "یخ"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-americano-soda",
+    "name": "آیس آمریکانو سودا لیمو",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/berry-lemonade.webp",
+    "description": "نسخه گازدار و مرکباتی آیس آمریکانو",
+    "emoji": "🍋",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "fresh",
+      "energy"
+    ],
+    "ingredients": [
+      "قهوه",
+      "لیمو"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-americano-apple",
+    "name": "آیس آمریکانو سیب سبز",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/iced-americano.webp",
+    "description": "آیس آمریکانو با طعم سیب سبز",
+    "emoji": "🍏",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "fresh",
+      "surprise"
+    ],
+    "ingredients": [
+      "قهوه",
+      "سیب"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-latte",
+    "name": "آیس لاته",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/iced-latte.webp",
+    "description": "اسپرسو و شیر خنک با طعمی متعادل",
+    "emoji": "🧊",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "energy",
+      "focus",
+      "tired"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شیر",
+      "یخ"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-mocha",
+    "name": "آیس موکا",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/chocolate-shake.webp",
+    "description": "قهوه و شکلات در نسخه خنک",
+    "emoji": "🍫",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "sweet",
+      "tired"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شکلات"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "strawberry-iced-latte",
+    "name": "آیس لاته توت‌فرنگی",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/iced-latte.webp",
+    "description": "لاته خنک با طعم توت‌فرنگی",
+    "emoji": "🍓",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "sweet",
+      "fresh"
+    ],
+    "ingredients": [
+      "قهوه",
+      "شیر",
+      "توت‌فرنگی"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "cold-brew",
+    "name": "کلد برو کلاسیک",
+    "section": "drinks",
+    "category": "coffee",
+    "image": "/images/cold-brew.webp",
+    "description": "قهوه دم‌آوری سرد",
+    "emoji": "🧊",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": true,
+    "moods": [
+      "energy",
+      "focus"
+    ],
+    "ingredients": [
+      "قهوه"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "hot-chocolate",
+    "name": "هات چاکلت",
+    "section": "drinks",
+    "category": "dessert",
+    "image": "/images/hot-chocolate.webp",
+    "description": "نوشیدنی شکلاتی گرم",
+    "emoji": "🍫",
+    "temperature": "hot",
+    "sweetness": "high",
+    "caffeine": false,
+    "moods": [
+      "calm",
+      "sweet",
+      "tired"
+    ],
+    "ingredients": [
+      "شکلات"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "masala",
+    "name": "چای ماسالا",
+    "section": "drinks",
+    "category": "tea",
+    "image": "/images/masala-tea.webp",
+    "description": "چای گرم با عطر ادویه‌ها",
+    "emoji": "🫖",
+    "temperature": "hot",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "calm",
+      "surprise"
+    ],
+    "ingredients": [
+      "چای",
+      "ادویه"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "tea-infusion",
+    "name": "چای و دمنوش",
+    "section": "drinks",
+    "category": "tea",
+    "image": "/images/herbal-tea.webp",
+    "description": "انتخابی گرم برای لحظه‌ای آرام",
+    "emoji": "🍵",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "calm",
+      "aftermeal"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "thyme-infusion",
+    "name": "دمنوش آویشن",
+    "section": "drinks",
+    "category": "tea",
+    "image": "/images/herbal-tea.webp",
+    "description": "دمنوش گیاهی گرم",
+    "emoji": "🌿",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "calm"
+    ],
+    "ingredients": [
+      "آویشن"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "borage-infusion",
+    "name": "دمنوش گل گاوزبان",
+    "section": "drinks",
+    "category": "tea",
+    "image": "/images/herbal-tea.webp",
+    "description": "دمنوش گل گاوزبان",
+    "emoji": "🌺",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "calm"
+    ],
+    "ingredients": [
+      "گل گاوزبان"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "protein-shake",
+    "name": "پروتئین شیک",
+    "section": "drinks",
+    "category": "wellness",
+    "image": "/images/mango-smoothie.webp",
+    "description": "نوشیدنی از گروه ولنس منو",
+    "emoji": "🥤",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "energy",
+      "tired"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "matcha",
+    "name": "ماچا",
+    "section": "drinks",
+    "category": "wellness",
+    "image": "/images/matcha.webp",
+    "description": "نوشیدنی ماچا",
+    "emoji": "🍵",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "focus",
+      "calm"
+    ],
+    "ingredients": [
+      "ماچا"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-matcha",
+    "name": "آیس ماچا",
+    "section": "drinks",
+    "category": "wellness",
+    "image": "/images/iced-matcha.webp",
+    "description": "ماچا در نسخه خنک",
+    "emoji": "🍃",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "focus",
+      "fresh"
+    ],
+    "ingredients": [
+      "ماچا"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "chocolate-shake",
+    "name": "شیک شکلات",
+    "section": "drinks",
+    "category": "shakes",
+    "image": "/images/chocolate-shake.webp",
+    "description": "شیک خنک با طعم شکلات",
+    "emoji": "🥤",
+    "temperature": "cold",
+    "sweetness": "high",
+    "caffeine": false,
+    "moods": [
+      "sweet",
+      "tired"
+    ],
+    "ingredients": [
+      "شکلات"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "iced-tea",
+    "name": "آیس تی",
+    "section": "drinks",
+    "category": "tea",
+    "image": "/images/berry-lemonade.webp",
+    "description": "چای سرد و خنک",
+    "emoji": "🧊",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": true,
+    "moods": [
+      "fresh",
+      "surprise"
+    ],
+    "ingredients": [
+      "چای"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "lemonade",
+    "name": "لیموناد",
+    "section": "drinks",
+    "category": "cold",
+    "image": "/images/berry-lemonade.webp",
+    "description": "نوشیدنی خنک با طعم لیمو",
+    "emoji": "🍋",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "fresh"
+    ],
+    "ingredients": [
+      "لیمو"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "mojito",
+    "name": "موهیتو",
+    "section": "drinks",
+    "category": "mocktail",
+    "image": "/images/mojito.webp",
+    "description": "ترکیب خنک نعناع و لیمو",
+    "emoji": "🌿",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "fresh",
+      "calm"
+    ],
+    "ingredients": [
+      "نعناع",
+      "لیمو"
+    ],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "smoothie",
+    "name": "اسموتی",
+    "section": "drinks",
+    "category": "smoothie",
+    "image": "/images/mango-smoothie.webp",
+    "description": "اسموتی میوه‌ای",
+    "emoji": "🥭",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "fresh",
+      "sweet"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "mocktail",
+    "name": "ماکتل",
+    "section": "drinks",
+    "category": "mocktail",
+    "image": "/images/berry-lemonade.webp",
+    "description": "نوشیدنی ترکیبی بدون الکل",
+    "emoji": "🍹",
+    "temperature": "cold",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "fresh",
+      "surprise"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "breakfast",
+    "name": "صبحانه",
+    "section": "food",
+    "category": "food",
+    "image": "/images/breakfast.webp",
+    "description": "انتخاب‌های صبحانه منوی WAY Café",
+    "emoji": "🍳",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "energy",
+      "calm"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "french-toast",
+    "name": "فرنچ تست",
+    "section": "food",
+    "category": "food",
+    "image": "/images/breakfast.webp",
+    "description": "از بخش صبحانه",
+    "emoji": "🍞",
+    "temperature": "hot",
+    "sweetness": "high",
+    "caffeine": false,
+    "moods": [
+      "sweet"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "oatmeal",
+    "name": "اوتمیل",
+    "section": "food",
+    "category": "food",
+    "image": "/images/oatmeal.webp",
+    "description": "انتخابی از بخش اوتمیل",
+    "emoji": "🥣",
+    "temperature": "hot",
+    "sweetness": "medium",
+    "caffeine": false,
+    "moods": [
+      "energy",
+      "calm"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "hot-sandwich",
+    "name": "ساندویچ گرم",
+    "section": "food",
+    "category": "food",
+    "image": "/images/hot-sandwich.webp",
+    "description": "از بخش ساندویچ‌های گرم",
+    "emoji": "🥪",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "energy",
+      "aftermeal"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "cold-sandwich",
+    "name": "ساندویچ سرد",
+    "section": "food",
+    "category": "food",
+    "image": "/images/cold-sandwich.webp",
+    "description": "از بخش ساندویچ‌های سرد",
+    "emoji": "🥪",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "fresh",
+      "energy"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "pasta",
+    "name": "پاستا",
+    "section": "food",
+    "category": "food",
+    "image": "/images/pasta.webp",
+    "description": "از بخش پاستا",
+    "emoji": "🍝",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "energy",
+      "aftermeal"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "alfredo-pasta",
+    "name": "پاستا آلفردو",
+    "section": "food",
+    "category": "food",
+    "image": "/images/pasta.webp",
+    "description": "از بخش پاستا",
+    "emoji": "🍝",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "energy"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "pesto-pasta",
+    "name": "پاستا پستو",
+    "section": "food",
+    "category": "food",
+    "image": "/images/pasta.webp",
+    "description": "از بخش پاستا",
+    "emoji": "🍝",
+    "temperature": "hot",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "energy"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "salad",
+    "name": "سالاد",
+    "section": "food",
+    "category": "food",
+    "image": "/images/salad.webp",
+    "description": "از بخش سالادها",
+    "emoji": "🥗",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "fresh",
+      "aftermeal"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  },
+  {
+    "id": "caesar-salad",
+    "name": "سالاد سزار",
+    "section": "food",
+    "category": "food",
+    "image": "/images/salad.webp",
+    "description": "از بخش سالادها",
+    "emoji": "🥗",
+    "temperature": "cold",
+    "sweetness": "low",
+    "caffeine": false,
+    "moods": [
+      "fresh"
+    ],
+    "ingredients": [],
+    "allergens": [],
+    "price": null,
+    "available": true
+  }
+]
